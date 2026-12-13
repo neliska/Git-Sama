@@ -9,3 +9,8 @@ Tento repozitář slouží k učení práce s Gitem a GitHubem.
 - Práce s Gitem
 - Práce s GitHubem
 - Commit a Push
+
+
+## Druha vetev
+
+Toto je uprava ve druhe vetvi.
