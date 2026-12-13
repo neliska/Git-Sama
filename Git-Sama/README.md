@@ -1,0 +1,11 @@
+# Git-Sama
+
+Můj první projekt na GitHubu.
+
+Tento repozitář slouží k učení práce s Gitem a GitHubem.
+
+## Co se učím
+
+- Práce s Gitem
+- Práce s GitHubem
+- Commit a Push
